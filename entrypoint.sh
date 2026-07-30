@@ -4,9 +4,12 @@ set -e
 echo "Running database migrations..."
 python -m alembic upgrade head
 
-# Always attempt to seed if no data exists
-echo "Checking database state..."
-python seed.py
+if [ "$SEED_DEMO_DATA" = "true" ]; then
+    echo "Checking database state for demo seed..."
+    python seed.py
+else
+    echo "Skipping demo seed. Set SEED_DEMO_DATA=true to enable it."
+fi
 
 echo "Starting uvicorn..."
 exec python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 2
