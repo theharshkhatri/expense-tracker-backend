@@ -1,0 +1,115 @@
+# Git and local source-control metadata
+.git/
+.gitignore
+.github/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files and credentials
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+CREDENTIALS.txt
+credentials.json
+service-account*.json
+firebase-adminsdk*.json
+client_secret*.json
+secrets.*
+*.secret
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Local databases and runtime data
+expenses.db
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+instance/
+media/
+uploads/
+tmp/
+temp/
+data/
+exports/
+reports/
+
+# Test, coverage, lint, and type-check artifacts
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.cache/
+test-results/
+
+# Logs and local process files
+logs/
+*.log
+*.log.*
+*.pid
+*.pid.lock
+
+# IDEs and OS noise
+.vscode/
+.idea/
+.fleet/
+.zed/
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Node/frontend artifacts, if added later
+node_modules/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Archives and backups
+*.7z
+*.gz
+*.rar
+*.tar
+*.tgz
+*.zip
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# Local scratch scripts
+scratch_test.py
+
+# Documentation drafts and generated reports
+*.md
+!README.md

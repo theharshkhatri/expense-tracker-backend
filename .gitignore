@@ -1,0 +1,232 @@
+# =============================================================================
+# Expense Tracker Backend - Git Ignore
+# FastAPI + SQLAlchemy + Alembic + PostgreSQL + Redis + pytest + Docker
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Python bytecode and interpreter cache
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# -----------------------------------------------------------------------------
+# Virtual environments and local Python tooling
+# -----------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.envrc
+.python-version
+
+# -----------------------------------------------------------------------------
+# Environment variables, secrets, and credentials
+# Keep committed examples, ignore real local values.
+# -----------------------------------------------------------------------------
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+
+CREDENTIALS.txt
+credentials.json
+service-account*.json
+firebase-adminsdk*.json
+client_secret*.json
+secrets.*
+*.secret
+
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# -----------------------------------------------------------------------------
+# Local databases and runtime state
+# Alembic migration files must stay tracked.
+# -----------------------------------------------------------------------------
+expenses.db
+db.sqlite3
+db.sqlite3-journal
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+instance/
+staticfiles/
+media/
+uploads/
+tmp/
+temp/
+
+# -----------------------------------------------------------------------------
+# Python packaging and build output
+# -----------------------------------------------------------------------------
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# -----------------------------------------------------------------------------
+# Test, coverage, lint, type-check, and profiling artifacts
+# -----------------------------------------------------------------------------
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.cache/
+.benchmarks/
+nosetests.xml
+junit.xml
+test-results/
+*.cover
+*.py,cover
+*.prof
+
+# -----------------------------------------------------------------------------
+# Logs and process files
+# -----------------------------------------------------------------------------
+logs/
+*.log
+*.log.*
+*.pid
+*.pid.lock
+*.seed
+
+# -----------------------------------------------------------------------------
+# Local scripts and scratch work
+# -----------------------------------------------------------------------------
+scratch_test.py
+.ipynb_checkpoints/
+
+# -----------------------------------------------------------------------------
+# Documentation drafts and generated reports
+# Keep only the primary project README.
+# -----------------------------------------------------------------------------
+*.md
+!README.md
+
+# -----------------------------------------------------------------------------
+# Docker and local infrastructure overrides
+# Keep Dockerfile and docker-compose.yml tracked.
+# -----------------------------------------------------------------------------
+.docker/
+docker-compose.override.yml
+compose.override.yml
+*.local.yml
+*.local.yaml
+
+# -----------------------------------------------------------------------------
+# Terraform and infrastructure state
+# -----------------------------------------------------------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# -----------------------------------------------------------------------------
+# Optional frontend/admin tooling artifacts
+# -----------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+coverage/
+
+# -----------------------------------------------------------------------------
+# IDEs and editors
+# -----------------------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/settings.example.json
+.idea/
+*.iml
+*.iws
+*.ipr
+.fleet/
+.zed/
+
+# -----------------------------------------------------------------------------
+# OS and filesystem noise
+# -----------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------------------------------------------------------
+# Archives, backups, generated exports, and rejected patches
+# -----------------------------------------------------------------------------
+*.7z
+*.gz
+*.rar
+*.tar
+*.tgz
+*.zip
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+data/
+exports/
+reports/
+
+.vscode/
